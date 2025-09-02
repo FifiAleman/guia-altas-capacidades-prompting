@@ -1,0 +1,1 @@
+# guia-altas-capacidades-prompting
